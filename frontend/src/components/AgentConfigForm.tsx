@@ -361,7 +361,7 @@ export function AgentConfigForm({ mode, instance, initialType, onSuccess, onCanc
       setFormResponsibility(instance.responsibility || "");
       setFormType(instance.agent_type);
       const merged = { ...EMPTY_CONFIG, ...(instance.config || {}) };
-      merged.embed_default = !!(instance.config && (instance.config as Record<string, unknown>).embed_default);
+      merged.embed_default = !!(instance.config && (instance.config as unknown as Record<string, unknown>).embed_default);
       if (merged.skills && Array.isArray(merged.skills)) {
         merged.skills = normalizeSkills(merged.skills) as AgentConfig["skills"];
       }
