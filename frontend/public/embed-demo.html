@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MarsAgent 嵌入演示</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+    h1 { font-size: 1.25rem; }
+    code { background: #f0f0f0; padding: 0.1em 0.3em; border-radius: 4px; }
+    .tip { background: #eff6ff; border-left: 4px solid #2563eb; padding: 0.75rem 1rem; margin: 1rem 0; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>MarsAgent 嵌入演示</h1>
+  <p>本页已加载右下角聊天气泡。点击右下角蓝色按钮即可打开右侧悬浮对话窗口。</p>
+  <div class="tip">
+    <strong>挂在任意网页：</strong>在目标页面加入一行脚本即可：<br>
+    <code>&lt;script src="<span id="embed-src">/embed.js</span>"&gt;&lt;/script&gt;</code><br>
+    指定单实例时加上：<code>data-instance-id="实例ID"</code>
+  </div>
+  <p>当前页仅作演示，实际部署时把 <code>src</code> 换成你的 MarsAgent 前端完整地址（如 <code>https://your-domain.com/embed.js</code>）。</p>
+
+  <!-- 嵌入脚本：从当前页同源加载，挂到浏览器右下角 -->
+  <script>
+    (function () {
+      var origin = window.location.origin;
+      var qs = new URLSearchParams(window.location.search);
+      var instanceId = qs.get('instance_id') || '';
+      var script = document.createElement('script');
+      script.src = origin + '/embed.js';
+      if (instanceId) script.setAttribute('data-instance-id', instanceId);
+      document.currentScript.parentNode.appendChild(script);
+    })();
+  </script>
+  <script>
+    document.getElementById('embed-src').textContent = window.location.origin + '/embed.js';
+  </script>
+</body>
+</html>

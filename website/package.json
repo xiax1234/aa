@@ -1,0 +1,22 @@
+{
+  "name": "marsagent-website",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "MarsAgent 企业级多智能体数据分析平台官网",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.7.10",
+    "@astrojs/sitemap": "^3.3.1",
+    "@astrojs/tailwind": "^6.0.2",
+    "tailwindcss": "^3.4.17",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.0.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

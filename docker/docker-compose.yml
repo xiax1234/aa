@@ -1,0 +1,95 @@
+services:
+  mysql:
+    image: mysql:8.0
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-marsagent}
+      MYSQL_USER: ${MYSQL_USER:-marsagent}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./mysql-init:/docker-entrypoint-initdb.d
+    command: --default-authentication-plugin=mysql_native_password --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -u root -p$$MYSQL_ROOT_PASSWORD"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - marsagent-net
+
+  backend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ../.env
+      - ./.env.docker
+    environment:
+      - MARS_MYSQL__HOST=mysql
+      - MARS_MYSQL__PORT=3306
+      - MARS_MYSQL__USER=${MYSQL_USER:-marsagent}
+      - MARS_MYSQL__PASSWORD=${MYSQL_PASSWORD}
+      - MARS_MYSQL__DATABASE=${MYSQL_DATABASE:-marsagent}
+      - MARS_REDIS__URL=redis://redis:6379/0
+      - MARS_CHROMA__HOST=chromadb
+      - MARS_CHROMA__PORT=8000
+    volumes:
+      - ../config_data:/app/config_data
+      - ../reports:/app/reports
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      chromadb:
+        condition: service_started
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/system/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 4G
+    networks:
+      - marsagent-net
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    command: redis-server --appendonly yes
+    restart: unless-stopped
+    networks:
+      - marsagent-net
+
+  chromadb:
+    image: chromadb/chroma:latest
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma-data:/chroma/chroma
+    restart: unless-stopped
+    networks:
+      - marsagent-net
+
+networks:
+  marsagent-net:
+    driver: bridge
+
+volumes:
+  mysql-data:
+  redis-data:
+  chroma-data:

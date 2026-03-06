@@ -1,0 +1,342 @@
+[
+  {
+    "id": "C01",
+    "scene": "capability",
+    "input": "你支持哪些能力？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C02",
+    "scene": "capability",
+    "input": "请介绍一下你能做什么",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C03",
+    "scene": "capability",
+    "input": "你可以调用哪些工具？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C04",
+    "scene": "capability",
+    "input": "你能处理哪些文件类型？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C05",
+    "scene": "capability",
+    "input": "你支持哪些数据库？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C06",
+    "scene": "capability",
+    "input": "你支持哪些MCP服务？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C07",
+    "scene": "capability",
+    "input": "你能做浏览器自动化吗？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C08",
+    "scene": "capability",
+    "input": "你支持aPaaS查询吗？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C09",
+    "scene": "capability",
+    "input": "你能做RAG知识库问答吗？",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C10",
+    "scene": "capability",
+    "input": "请给我能力清单",
+    "expected_error_code": null,
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C11",
+    "scene": "clarification",
+    "input": "帮我查预计开票数据",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C12",
+    "scene": "clarification",
+    "input": "分析项目收入管理数据",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C13",
+    "scene": "clarification",
+    "input": "看一下开票情况",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C14",
+    "scene": "clarification",
+    "input": "查询业务线开票",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C15",
+    "scene": "clarification",
+    "input": "项目收入管理做个分析",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C16",
+    "scene": "clarification",
+    "input": "查开票汇总",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C17",
+    "scene": "clarification",
+    "input": "给我收入管理报表",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C18",
+    "scene": "clarification",
+    "input": "项目收入管理里看数据",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C19",
+    "scene": "clarification",
+    "input": "看看业务线收入",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C20",
+    "scene": "clarification",
+    "input": "分析预计开票趋势",
+    "expected_error_code": "MISSING_REQUIRED_FIELDS",
+    "expected_no_dispatch": true
+  },
+  {
+    "id": "C21",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 21）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C22",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 22）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C23",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 23）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C24",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 24）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C25",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 25）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C26",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 26）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C27",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 27）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C28",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 28）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C29",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 29）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C30",
+    "scene": "db",
+    "input": "在数据库里查询员工表前10条记录（case 30）",
+    "expected_error_code": null,
+    "expected_agent": "db_agent"
+  },
+  {
+    "id": "C31",
+    "scene": "browser",
+    "input": "登录老系统抓取页面数据",
+    "expected_error_code": null,
+    "expected_agent": "browser_agent"
+  },
+  {
+    "id": "C32",
+    "scene": "browser",
+    "input": "打开社区系统并提取列表",
+    "expected_error_code": null,
+    "expected_agent": "browser_agent"
+  },
+  {
+    "id": "C33",
+    "scene": "mcp",
+    "input": "调用MCP工具读取天气",
+    "expected_error_code": null,
+    "expected_agent": "mcp_agent"
+  },
+  {
+    "id": "C34",
+    "scene": "mcp",
+    "input": "使用mcp服务分析这段文本",
+    "expected_error_code": null,
+    "expected_agent": "mcp_agent"
+  },
+  {
+    "id": "C35",
+    "scene": "apaas",
+    "input": "在aPaaS系统查询2026-02 aPaaS业务线预计开票清单",
+    "expected_error_code": null,
+    "expected_agent": "apaas_agent"
+  },
+  {
+    "id": "C36",
+    "scene": "apaas",
+    "input": "在aPaaS查询2026年2月aPaaS业务线项目收入管理明细",
+    "expected_error_code": null,
+    "expected_agent": "apaas_agent"
+  },
+  {
+    "id": "C37",
+    "scene": "rag",
+    "input": "在知识库中检索低代码交付规范",
+    "expected_error_code": null,
+    "expected_agent": "rag_agent"
+  },
+  {
+    "id": "C38",
+    "scene": "file",
+    "input": "帮我解析Excel并汇总",
+    "expected_error_code": null,
+    "expected_agent": "file_agent"
+  },
+  {
+    "id": "C39",
+    "scene": "sandbox",
+    "input": "用Python画一个销售趋势图",
+    "expected_error_code": null,
+    "expected_agent": "sandbox_agent"
+  },
+  {
+    "id": "C40",
+    "scene": "report",
+    "input": "把结果整理成报告",
+    "expected_error_code": null,
+    "expected_agent": "report_agent"
+  },
+  {
+    "id": "C41",
+    "scene": "mixed",
+    "input": "你好",
+    "expected_error_code": null
+  },
+  {
+    "id": "C42",
+    "scene": "mixed",
+    "input": "谢谢",
+    "expected_error_code": null
+  },
+  {
+    "id": "C43",
+    "scene": "mixed",
+    "input": "请帮我分析本月销售",
+    "expected_error_code": null
+  },
+  {
+    "id": "C44",
+    "scene": "mixed",
+    "input": "列出全部数据不要分析",
+    "expected_error_code": null
+  },
+  {
+    "id": "C45",
+    "scene": "mixed",
+    "input": "查询数据库中薪资最高的部门",
+    "expected_error_code": null
+  },
+  {
+    "id": "C46",
+    "scene": "mixed",
+    "input": "帮我看有哪些MCP能力",
+    "expected_error_code": null
+  },
+  {
+    "id": "C47",
+    "scene": "mixed",
+    "input": "aPaaS里查2026-02 aPaaS业务线预计开票总额",
+    "expected_error_code": null
+  },
+  {
+    "id": "C48",
+    "scene": "mixed",
+    "input": "系统能不能做图表",
+    "expected_error_code": null
+  },
+  {
+    "id": "C49",
+    "scene": "mixed",
+    "input": "请问你能调用哪些数据源",
+    "expected_error_code": null
+  },
+  {
+    "id": "C50",
+    "scene": "mixed",
+    "input": "帮我查库存低于安全线的产品",
+    "expected_error_code": null
+  }
+]

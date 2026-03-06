@@ -1,0 +1,178 @@
+{
+  "e4c0fdf10ddb4f63": {
+    "session_id": "sess_mm1ot5a9",
+    "trace_id": "5f210b19d4d942ca",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "回答不对",
+    "username": "admin",
+    "id": "e4c0fdf10ddb4f63",
+    "created_at": "2026-02-25T07:03:03.474866",
+    "doc_updated": false
+  },
+  "b5c39711e4674531": {
+    "session_id": "sess_mm2tlown",
+    "trace_id": "1760062626404bb0",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "",
+    "username": "admin",
+    "id": "b5c39711e4674531",
+    "created_at": "2026-02-26T02:09:55.363845",
+    "doc_updated": false
+  },
+  "8e7953b8f5c8436f": {
+    "session_id": "sess_mm2v30ie",
+    "trace_id": "750ec1b05acd4477",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "",
+    "username": "admin",
+    "id": "8e7953b8f5c8436f",
+    "created_at": "2026-02-26T02:59:44.812586",
+    "doc_updated": false
+  },
+  "d7dc2d89edd74264": {
+    "session_id": "sess_mm2vr0pw",
+    "trace_id": "732e119d59c647a1",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "",
+    "username": "admin",
+    "id": "d7dc2d89edd74264",
+    "created_at": "2026-02-26T03:06:25.478267",
+    "doc_updated": false
+  },
+  "bada08858c4e4625": {
+    "session_id": "sess_mm2vwpj9",
+    "trace_id": "e9d607f32ebf481b",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "",
+    "username": "admin",
+    "id": "bada08858c4e4625",
+    "created_at": "2026-02-26T03:09:12.742933",
+    "doc_updated": true
+  },
+  "dbc0cb6c19bd4ce8": {
+    "session_id": "sess_mm2w1qtq",
+    "trace_id": "763740f0325e4132",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "回答不准确",
+    "username": "admin",
+    "id": "dbc0cb6c19bd4ce8",
+    "created_at": "2026-02-26T03:13:29.797461",
+    "doc_updated": true
+  },
+  "b8265f2b510e4492": {
+    "session_id": "sess_mm2w7jzp",
+    "trace_id": "d8e812918e2c461d",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "1",
+    "username": "admin",
+    "id": "b8265f2b510e4492",
+    "created_at": "2026-02-26T03:18:43.107251",
+    "doc_updated": true
+  },
+  "66c0ecfa7e1a4cc9": {
+    "session_id": "sess_mm318qmt",
+    "trace_id": "09ae846319dd467f",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "1111",
+    "username": "admin",
+    "id": "66c0ecfa7e1a4cc9",
+    "created_at": "2026-02-26T08:11:00.440968",
+    "doc_updated": true
+  },
+  "068a2dcde21f44d8": {
+    "session_id": "sess_mm38l3oz",
+    "trace_id": "4a67404ce9164f4e",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "完全不对",
+    "username": "admin",
+    "id": "068a2dcde21f44d8",
+    "created_at": "2026-02-26T09:05:17.040428",
+    "doc_updated": true
+  },
+  "9441575513b244f2": {
+    "session_id": "sess_mm4nzshu",
+    "trace_id": "e214c294159e4904",
+    "message_index": 2,
+    "rating": -1,
+    "comment": "瞎说",
+    "username": "admin",
+    "id": "9441575513b244f2",
+    "created_at": "2026-02-27T09:06:39.641795",
+    "doc_updated": true
+  },
+  "77f3b935984e4338": {
+    "session_id": "sess_mm4o5gh6",
+    "trace_id": "196565a13d7646ce",
+    "message_index": 0,
+    "rating": 1,
+    "comment": "",
+    "username": "admin",
+    "id": "77f3b935984e4338",
+    "created_at": "2026-02-27T09:07:36.854605",
+    "doc_updated": false
+  },
+  "606ae69dfa2c46a0": {
+    "session_id": "sess_mm4rj7b8",
+    "trace_id": "f67876351e9f4426",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "太复杂",
+    "username": "admin",
+    "id": "606ae69dfa2c46a0",
+    "created_at": "2026-02-27T10:51:32.362326",
+    "doc_updated": true
+  },
+  "65a475dd8848494c": {
+    "session_id": "sess_mm68719l",
+    "trace_id": "4b306c7dd7864135",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "111",
+    "username": "admin",
+    "id": "65a475dd8848494c",
+    "created_at": "2026-02-28T11:17:04.880788",
+    "doc_updated": true
+  },
+  "2d0363c3b3054516": {
+    "session_id": "sess_mm94t1gf",
+    "trace_id": "902998ca62ac482e",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "没答案",
+    "username": "admin",
+    "id": "2d0363c3b3054516",
+    "created_at": "2026-03-02T12:05:14.881742",
+    "doc_updated": true
+  },
+  "0a736c59103e42ba": {
+    "session_id": "sess_mm950ovc",
+    "trace_id": "816c2015ed864f3f",
+    "message_index": 0,
+    "rating": -1,
+    "comment": "没文档",
+    "username": "admin",
+    "id": "0a736c59103e42ba",
+    "created_at": "2026-03-02T12:11:07.659925",
+    "doc_updated": true
+  },
+  "18f4df21ef88496e": {
+    "session_id": "sess_mm95l54o",
+    "trace_id": "b09fbf581cba458a",
+    "message_index": 1,
+    "rating": -1,
+    "comment": "文档缺失",
+    "username": "admin",
+    "id": "18f4df21ef88496e",
+    "created_at": "2026-03-02T12:28:14.585946",
+    "doc_updated": true
+  }
+}

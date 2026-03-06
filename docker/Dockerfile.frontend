@@ -1,0 +1,35 @@
+# 前端生产镜像：构建 Next.js 并以 next start 运行
+FROM node:20-alpine AS builder
+
+WORKDIR /app
+
+COPY frontend/package.json frontend/package-lock.json* ./
+RUN npm ci 2>/dev/null || npm install
+
+COPY frontend/ ./
+
+# 构建时注入后端 API 地址（生产环境必须与用户访问前端的域名/反向代理一致）
+ARG NEXT_PUBLIC_API_URL
+ENV NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL}
+
+RUN npm run build
+
+# 运行阶段：保留 node_modules 以执行 next start
+FROM node:20-alpine
+
+WORKDIR /app
+
+ENV NODE_ENV=production
+ENV NEXT_TELEMETRY_DISABLED=1
+
+COPY --from=builder /app/package.json ./
+COPY --from=builder /app/node_modules ./node_modules
+COPY --from=builder /app/.next ./.next
+COPY --from=builder /app/public ./public
+
+# next start 需要配置文件
+COPY --from=builder /app/next.config.* ./
+
+EXPOSE 3000
+
+CMD ["npm", "run", "start"]

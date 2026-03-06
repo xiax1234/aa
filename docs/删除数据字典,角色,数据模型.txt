@@ -1,0 +1,52 @@
+删除数据字典：
+
+在对应xdap_app_租户id   数据库下找到表
+
+apaas_data_dictionary   数据字典表
+apaas_data_dictionary_value   数据字典值表
+
+
+删除语句：
+
+delete from xdap_app_租户id.apaas_data_dictionary where dictionary_code = "<此处为数据字典编码>";
+delete from xdap_app_租户id.apaas_data_dictionary_value where dictionary_id = "<此处为上述apaas_data_dictionary表删除数据中的id字段>";
+
+
+删除角色
+
+在对应xdap_app_租户id   数据库下找到表
+
+xdap_roles     角色表
+xdap_role_users    角色用户绑定表
+apaas_role_params   角色参数表
+apaas_role_user_params   角色用户下的角色参数值表
+apaas_role_user_params_group   角色用户参数组表
+
+先根据角色编码查询角色id 
+
+SELECT id FROM `xdap_roles` where role_code = "<角色编码>";
+
+删除语句：
+
+delete from xdap_app_租户id.apaas_role_user_params where role_id = "<上述查询得到的角色id>";
+delete from xdap_app_租户id.apaas_role_user_params_group where role_id = "<上述查询得到的角色id>";
+delete from xdap_app_租户id.xdap_role_users where role_id = "<上述查询得到的角色id>";
+delete from xdap_app_租户id.apaas_role_params where role_id = "<上述查询得到的角色id>";
+delete from xdap_app_租户id.xdap_roles where id = "<上述查询得到的角色id>";
+
+
+删除数据模型
+
+在对应xdap_app_租户id   数据库下找到表
+
+apaas_data_model   数据模型表
+apaas_data_model_field   数据模型字段表
+
+先根据模型编码查询模型id 
+
+SELECT id FROM `apaas_data_model` where model_code = "<数据模型编码>";
+
+删除语句：
+
+delete from xdap_app_租户id.apaas_data_model_field where model_id = "<上述查询得到的模型id>";
+delete from xdap_app_租户id.apaas_data_model where id = "<上述查询得到的模型id>";

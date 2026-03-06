@@ -1,0 +1,207 @@
+{
+  "login": "ok",
+  "url": "https://apaas-dev8.dfy.definesys.cn/app/dragonfly/crm/",
+  "app_id": "801830064172826624",
+  "tenant_id": "566642786573484033",
+  "menu_sample_count": 3,
+  "capabilities": {
+    "menu_v2": {
+      "name_cn": "菜单目录查询(v2)",
+      "status": "ok",
+      "detail": "返回 25 项",
+      "data": {
+        "count": 25,
+        "sample_menu_names": [
+          "我的待办",
+          "我的待阅",
+          "我发起的",
+          "我的已办",
+          "流程待办管理"
+        ]
+      }
+    },
+    "menu_legacy": {
+      "name_cn": "菜单目录查询(旧)",
+      "status": "ok",
+      "detail": "返回 18 项",
+      "data": {
+        "count": 18,
+        "sample_menu_names": [
+          "异步任务管理",
+          "客户管理",
+          "商机管理",
+          "商机跟进记录",
+          "合同管理"
+        ]
+      }
+    },
+    "list_view_tab": {
+      "name_cn": "列表视图TabId",
+      "status": "ok",
+      "detail": "tabId=697087ada9df5a15873d142d",
+      "data": {
+        "tabId": "697087ada9df5a15873d142d"
+      }
+    },
+    "form_components": {
+      "name_cn": "表单字段/组件列表",
+      "status": "ok",
+      "detail": "字段数=17",
+      "data": {
+        "field_count": 17
+      }
+    },
+    "form_list_query": {
+      "name_cn": "表单列表分页查询",
+      "status": "ok",
+      "detail": "total=0",
+      "data": {
+        "total": 0
+      }
+    },
+    "form_detail": {
+      "name_cn": "表单单条详情",
+      "status": "ok",
+      "detail": "无数据可查详情",
+      "data": {}
+    },
+    "form_save": {
+      "name_cn": "表单新增/编辑",
+      "status": "skip",
+      "detail": "写操作仅探测接口存在，不真实执行",
+      "data": {}
+    },
+    "form_delete": {
+      "name_cn": "表单单条删除",
+      "status": "skip",
+      "detail": "写操作仅探测接口存在，不真实执行",
+      "data": {}
+    },
+    "form_batch_delete": {
+      "name_cn": "表单批量删除",
+      "status": "skip",
+      "detail": "写操作仅探测接口存在，不真实执行",
+      "data": {}
+    },
+    "todo_list": {
+      "name_cn": "待办/任务列表",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "todo_count": {
+      "name_cn": "待办数量",
+      "status": "error",
+      "detail": "HTTP 200 code= <!DOCTYPE html><html lang=zh-CN style=\"font-size: 14px;\"><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=renderer content=webkit><meta name=viewport content=\"wi",
+      "data": {}
+    },
+    "process_instance_list": {
+      "name_cn": "流程实例列表",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "process_definition_list": {
+      "name_cn": "流程定义列表",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "approve": {
+      "name_cn": "流程审批-同意",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "reject": {
+      "name_cn": "流程审批-拒绝",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "transfer": {
+      "name_cn": "流程审批-转交",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "my_pending": {
+      "name_cn": "我的待办",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "my_done": {
+      "name_cn": "已办查询",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "export_excel": {
+      "name_cn": "导出Excel",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "message_list": {
+      "name_cn": "消息/通知列表",
+      "status": "error",
+      "detail": "HTTP 200 code= <!DOCTYPE html><html lang=zh-CN style=\"font-size: 14px;\"><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=renderer content=webkit><meta name=viewport content=\"wi",
+      "data": {}
+    },
+    "org_tree": {
+      "name_cn": "组织架构/部门树",
+      "status": "error",
+      "detail": "HTTP 200 code= <!DOCTYPE html><html lang=zh-CN style=\"font-size: 14px;\"><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=renderer content=webkit><meta name=viewport content=\"wi",
+      "data": {}
+    },
+    "user_list": {
+      "name_cn": "用户列表",
+      "status": "error",
+      "detail": "HTTP 200 code= <!DOCTYPE html><html lang=zh-CN style=\"font-size: 14px;\"><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=renderer content=webkit><meta name=viewport content=\"wi",
+      "data": {}
+    },
+    "form_config_detail": {
+      "name_cn": "表单配置详情",
+      "status": "error",
+      "detail": "HTTP 200 code= <!DOCTYPE html><html lang=zh-CN style=\"font-size: 14px;\"><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=renderer content=webkit><meta name=viewport content=\"wi",
+      "data": {}
+    },
+    "print_preview": {
+      "name_cn": "打印/预览",
+      "status": "error",
+      "detail": "HTTP 200 code= <!DOCTYPE html><html lang=zh-CN style=\"font-size: 14px;\"><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=renderer content=webkit><meta name=viewport content=\"wi",
+      "data": {}
+    },
+    "attachment_upload": {
+      "name_cn": "附件上传",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "attachment_download": {
+      "name_cn": "附件下载",
+      "status": "error",
+      "detail": "HTTP 200 code= <!DOCTYPE html><html lang=zh-CN style=\"font-size: 14px;\"><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content=\"IE=edge\"><meta name=renderer content=webkit><meta name=viewport content=\"wi",
+      "data": {}
+    },
+    "process_start": {
+      "name_cn": "流程发起",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    },
+    "process_withdraw": {
+      "name_cn": "流程撤回",
+      "status": "error",
+      "detail": "HTTP 200 code=warning 没有权限",
+      "data": {}
+    },
+    "process_cc": {
+      "name_cn": "抄送",
+      "status": "error",
+      "detail": "HTTP 500 code=error Request method 'POST' not supported",
+      "data": {}
+    }
+  }
+}
